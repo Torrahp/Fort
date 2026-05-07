@@ -1,0 +1,11 @@
+/* ── Multi-page scroll area ──────────────────────────────────────────────── */
+.wrapper {
+  flex: 1;
+  overflow: auto;
+  background: #d6dce4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2.5rem;
+  gap: 2rem;
+}

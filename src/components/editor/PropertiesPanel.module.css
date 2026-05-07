@@ -1,0 +1,135 @@
+.panel {
+  width: 16rem;
+  background: #ffffff;
+  border-left: 1px solid #e5e7eb;
+  overflow-y: auto;
+  user-select: none;
+}
+
+.empty {
+  width: 16rem;
+  background: #ffffff;
+  border-left: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.emptyText {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  text-align: center;
+}
+
+/* ── Panel header ── */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.elementType {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #374151;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.btnDelete {
+  font-size: 0.75rem;
+  color: #ef4444;
+  padding: 0.125rem 0.5rem;
+  border-radius: 0.25rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+.btnDelete:hover { color: #b91c1c; background: #fef2f2; }
+
+/* ── Body ── */
+.body {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* ── Section ── */
+.sectionLabel {
+  font-size: 0.625rem;
+  font-weight: 600;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 0.5rem;
+}
+
+.sectionRows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* ── Row ── */
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.rowLabel {
+  font-size: 0.75rem;
+  color: #6b7280;
+  width: 2.5rem;
+  flex-shrink: 0;
+}
+
+/* ── Inputs ── */
+.numInput {
+  font-size: 0.75rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.25rem;
+  padding: 0.125rem 0.5rem;
+  width: 100%;
+  text-align: right;
+}
+
+.selectInput {
+  font-size: 0.75rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.25rem;
+  padding: 0.125rem 0.25rem;
+  width: 100%;
+}
+
+.colorRow {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.colorSwatch {
+  width: 1.5rem;
+  height: 1.5rem;
+  padding: 0;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+
+.colorHex {
+  font-size: 0.625rem;
+  color: #9ca3af;
+  font-family: monospace;
+}
+
+.layerId {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  margin: 0;
+}

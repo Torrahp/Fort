@@ -1,0 +1,9 @@
+# Dependency folders
+node_modules/
+dist/
+build/
+
+# Environment variables (Security!)
+.env
+.env.local
+

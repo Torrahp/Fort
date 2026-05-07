@@ -1,0 +1,190 @@
+/* ── A4 paper (794 × 1123px @ 96dpi) ───────────────────────────────────── */
+.page {
+  position: relative;
+  background: #ffffff;
+  box-shadow: 0 6px 32px rgba(0,0,0,0.18);
+  font-family: "Angsana New", "Angsana UPC", serif;
+  border-top: 5px solid #c0392b;
+  width: 794px;
+  min-height: 1123px;
+  padding: 32px 40px 40px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Header typography ───────────────────────────────────────────────────── */
+.companyName {
+  font-size: 14pt;
+  font-weight: bold;
+  color: #1a3a6b;
+  margin: 0;
+}
+
+.pageTitle {
+  font-size: 20pt;
+  font-weight: bold;
+  color: #1a3a6b;
+  text-align: center;
+  margin: 0 0 4px;
+}
+
+.stationTitle {
+  font-size: 15pt;
+  font-weight: bold;
+  color: #c0392b;
+  text-align: center;
+  margin: 0;
+}
+
+/* ── Dividers ────────────────────────────────────────────────────────────── */
+.dividerBlue {
+  border: none;
+  border-top: 2px solid #1a3a6b;
+  margin: 8px 0;
+}
+
+.dividerRed {
+  border: none;
+  border-top: 1px solid #c0392b;
+  margin: 4px 0 10px;
+}
+
+/* ── WI Table ────────────────────────────────────────────────────────────── */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #d1d5db;
+}
+
+.tableHead {
+  background: #1a3a6b;
+  color: #ffffff;
+}
+
+.thSeq {
+  width: 40px;
+  padding: 6px 4px;
+  font-size: 11pt;
+  font-family: "Angsana New", serif;
+  text-align: center;
+  border-right: 1px solid #2d5a9e;
+}
+
+.thDetail {
+  padding: 6px 12px;
+  font-size: 11pt;
+  font-family: "Angsana New", serif;
+  text-align: left;
+  border-right: 1px solid #2d5a9e;
+}
+
+.thName {
+  width: 200px;
+  padding: 6px 10px;
+  font-size: 11pt;
+  font-family: "Angsana New", serif;
+  text-align: left;
+}
+
+/* ── Page footer (bottom of A4) ──────────────────────────────────────────── */
+.pageFooter {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: space-between;
+  font-size: 8.5pt;
+  color: #9ca3af;
+  font-family: "Angsana New", serif;
+}
+
+/* ── Empty state ─────────────────────────────────────────────────────────── */
+.empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: #9ca3af;
+  font-size: 12pt;
+  font-family: "Angsana New", serif;
+  flex: 1;
+}
+
+/* ── Inline editing — transparent input ──────────────────────────────────── */
+.inlineInput {
+  background: transparent;
+  border: none;
+  outline: none;
+  font-family: "Angsana New", "Angsana UPC", serif;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  width: 100%;
+  padding: 1px 3px;
+  margin: 0;
+  border-radius: 2px;
+  transition: background 0.15s;
+  display: block;
+}
+.inlineInput:hover  { background: rgba(26,58,107,0.05); }
+.inlineInput:focus  { background: rgba(26,58,107,0.07); outline: 1px dashed #93c5fd; outline-offset: 1px; }
+
+/* ── Inline tag list (MODEL SAP / CUSTOMER / Tools) ──────────────────────── */
+.inlineTagWrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  align-items: center;
+  min-height: 22px;
+}
+
+.inlineTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  background: #dbeafe;
+  color: #1a3a6b;
+  border-radius: 9999px;
+  padding: 1px 8px 1px 10px;
+  font-size: 11pt;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+.inlineTagCustomer {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.inlineTagTool {
+  background: #f0fdf4;
+  color: #166534;
+}
+
+.inlineTagRemove {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: inherit;
+  font-size: 12pt;
+  line-height: 1;
+  padding: 0 2px;
+  opacity: 0.4;
+  transition: opacity 0.1s, color 0.1s;
+}
+.inlineTagRemove:hover { opacity: 1; color: #c0392b; }
+
+.inlineTagAddInput {
+  background: transparent;
+  border: none;
+  outline: none;
+  border-bottom: 1px dashed #93c5fd;
+  font-family: "Angsana New", "Angsana UPC", serif;
+  font-size: 10pt;
+  color: #1a3a6b;
+  min-width: 4ch;
+  max-width: 12ch;
+  padding: 1px 2px;
+  transition: border-color 0.15s;
+}
+.inlineTagAddInput:focus { border-bottom-color: #1a3a6b; }
